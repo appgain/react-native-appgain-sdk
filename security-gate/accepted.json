@@ -1,0 +1,67 @@
+{
+  "e9eb103cf1990fa2": {
+    "rule": "GHSA-23hp-3jrh-7fpw",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "eb41abf06eba3f70": {
+    "rule": "GHSA-327c-qx3v-h673",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "98567c124a8823b1": {
+    "rule": "GHSA-4cpg-3vgw-4877",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "be237917e65792c3": {
+    "rule": "GHSA-67hx-6x53-jw92",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "48c0aea831d6d810": {
+    "rule": "GHSA-7mhc-prgv-r3q4",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "861c1cf22da65fef": {
+    "rule": "GHSA-crh6-fp67-6883",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "b9c350224f3ee220": {
+    "rule": "GHSA-f5x2-xv93-4p23",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "e911ffd9d154d77f": {
+    "rule": "GHSA-gff7-g5r8-mg8m",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "a9f01522328d6047": {
+    "rule": "GHSA-ghv9-86vm-4v8m",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "aa763a8428bd2a0d": {
+    "rule": "GHSA-mph8-6787-r8hw",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "ea23bea65f5dcf27": {
+    "rule": "GHSA-v8v8-6859-qxm4",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "6354a363f0d6d658": {
+    "rule": "GHSA-w7jw-789q-3m8p",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  },
+  "b1d5e78cdec81fe1": {
+    "rule": "GHSA-xvch-5gv4-984h",
+    "where": "package-lock.json:1",
+    "reason": "Already there when the gate was added (27 Dec 2026). Needs a package update."
+  }
+}
